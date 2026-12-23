@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sarkari-exam-update.vercel.app/sitemap.xml
+Sitemap: https://study-and-exam-updates-eight.vercel.app/sitemap.xml
